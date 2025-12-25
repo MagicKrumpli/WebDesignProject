@@ -1,0 +1,33 @@
+$body-bg-color: #c2f1c2;
+$body-dflt-pt: 99px;
+$resp-font-size: calc(0.1em + 1vw);
+$basic-side-margin: 20px;
+$navbar-bg-color: rgb(26, 61, 37);
+$cart-badge-top: 1em;
+$cart-badge-left: 7em;
+
+html {
+    font-size: $resp-font-size;
+}
+
+body {
+    background-color: $body-bg-color;
+    padding-top: $body-dflt-pt;
+}
+
+.cst-img-deliver {
+    height: 300px;
+}
+
+.navbar {
+    background-color: $navbar-bg-color;
+}
+
+#cart-amount {
+    top: $cart-badge-top;
+    left: $cart-badge-left;
+}
+
+.card{
+    background-color: #e5e5a6;
+}uhfghgjuyg8yu

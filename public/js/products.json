@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Bolognese",
+    "description": "Long flat Egg Pasta in a rich Ragu sauce of Beef and Pork topped with freshly grated Parmesan.",
+    "image_url": "/images/products/meals/bolognese.png",
+    "category": "pasta",
+    "price": 15.5
+  },
+  {
+    "id": 2,
+    "name": "Canelones",
+    "description": "Oven Baked Beef filled Egg Pasta rolls in a rich Tomato Sauce, topped with Mozzarella and Grated Parmesan Cheese",
+    "image_url": "/images/products/meals/canelones.png",
+    "category": "pasta",
+    "price": 14
+  },
+  {
+    "id": 3,
+    "name": "Carbonara",
+    "description": "Spaghetti with crispy Pancetta, ground Black Pepper tossed with fresh Egg and Parmesan Cheese Mix",
+    "image_url": "/images/products/meals/carbonara.png",
+    "category": "pasta",
+    "price": 13
+  },
+  {
+    "id": 4,
+    "name": "Pesto",
+    "description": "Spaghetti with fresh basil, garlic and pine nuts sauce topped with Parmesan",
+    "image_url": "/images/products/meals/peasto.png",
+    "category": "pasta",
+    "price": 12
+  },
+  {
+    "id": 5,
+    "name": "Prawn Pasta",
+    "description": "Rigatoni Pasta with Cherry Tomato, King Prawns, Aubergine and Zucchini tossed with Buffalo Mozzarella and garnished with fresh Basil.",
+    "image_url": "/images/products/meals/prawnPasta.png",
+    "category": "pasta",
+    "price": 16.99
+  },
+  {
+    "id": 6,
+    "name": "Margheritta",
+    "description": "Tomatoes, mozzarella, basil, extra virgin olive oil",
+    "image_url": "/images/products/meals/margheritta.png",
+    "category": "pizza",
+    "price": 16
+  },
+  {
+    "id": 7,
+    "name": "Pepperoni",
+    "description": "Grated tomatoes, mozzarella cheese, pepperoni salami, mushrooms, capers, oregano",
+    "image_url": "/images/products/meals/peperoni.png",
+    "category": "pizza",
+    "price": 13
+  },
+  {
+    "id": 8,
+    "name": "Hawaiian",
+    "description": "Pineapple, tomato sauce, mozzarella, ham, bacon",
+    "image_url": "/images/products/meals/hawaiian.png",
+    "category": "pizza",
+    "price": 13
+  },
+  {
+    "id": 9,
+    "name": "Black tea",
+    "description": "Assam Black Tea (India)",
+    "image_url": "/images/products/drinks/black-tea.jpeg",
+    "category": "drinks",
+    "price": 2
+  },
+  {
+    "id": 10,
+    "name": "Green tea",
+    "description": "Jasmine Green Tea (China)",
+    "image_url": "/images/products/drinks/green-tea.jpeg",
+    "category": "drinks",
+    "price": 2
+  },
+  {
+    "id": 11,
+    "name": "Milk tea",
+    "description": "British tea",
+    "image_url": "/images/products/drinks/milk-tea.jpeg",
+    "category": "drinks",
+    "price": 3
+  },
+  {
+    "id": 12,
+    "name": "Cappuccino",
+    "description": "Hot espresso-based coffee drink made with layers of espresso, steamed milk and milk foam on top",
+    "image_url": "/images/products/drinks/cappuccino.jpeg",
+    "category": "drinks",
+    "price": 3
+  },
+  {
+    "id": 13,
+    "name": "Espresso",
+    "description": "A small but strong shot of espresso",
+    "image_url": "/images/products/drinks/espresso.jpeg",
+    "category": "drinks",
+    "price": 2.5
+  },
+  {
+    "id": 14,
+    "name": "Latte",
+    "description": "A delicious latte made with one shot of espresso, steamed milk and a thin layer of frothed milk on top",
+    "image_url": "/images/products/drinks/latte.jpeg",
+    "category": "drinks",
+    "price": 3
+  },
+  {
+    "id": 15,
+    "name": "Milkshake",
+    "description": "A sweet drink with milk, ice cream, caramel sauce and banana",
+    "image_url": "/images/products/drinks/milkshake.jpeg",
+    "category": "drinks",
+    "price": 4
+  }
+]

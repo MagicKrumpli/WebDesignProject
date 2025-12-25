@@ -1,0 +1,88 @@
+<main class="flex-fill">
+    <!-- Carousel -->
+    <div id="carousel-home-preview" class="carousel slide mt-0 mb-5" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+        </div>
+
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="images/general/restaurant-hall.jpg" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-flex flex-column h-100 align-items-center justify-content-center">
+                    <h2 class="text-decoration-underline text-uppercase">Pasta Viva</h2>
+                    <p class="fs-3 text-uppercase">Try the taste of italian traditions</p>
+                    <a 'nav-link {{#if state.menu}}active{{/if}}' href='menu'
+                        class="btn rounded-0 btn-outline-light border-3 px-4 py-2 text-uppercase"><b>Order
+                            Now</b></a>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="images/general/restaurant-hall-pizza.jpg" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-flex flex-column h-100 align-items-center justify-content-center">
+                    <h2 class="text-decoration-underline text-uppercase">Pasta Viva</h2>
+                    <p class="fs-3 text-uppercase">Try the taste of italian traditions</p>
+                    <a 'nav-link {{#if state.menu}}active{{/if}}' href='menu'
+                        class="btn rounded-0 btn-outline-light border-3 px-4 py-2 text-uppercase"><b>Order
+                            Now</b></a>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="images/general/restaurant-hall-pasta.jpg" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-flex flex-column h-100 align-items-center justify-content-center">
+                    <h2 class="text-decoration-underline text-uppercase">Pasta Viva</h2>
+                    <p class="fs-3 text-uppercase">Try the taste of italian traditions</p>
+                    <a 'nav-link {{#if state.menu}}active{{/if}}' href='menu'
+                        class="btn rounded-0 btn-outline-light border-3 px-4 py-2 text-uppercase"><b>Order
+                            Now</b></a>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carousel-home-preview"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carousel-home-preview"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <!-- Restaurant Short Description -->
+    <div class="container w-75 mt-3">
+        <div class="row justify-content-between border border-4 py-4">
+            <div class="col col-6 d-flex flex-column justify-content-evenly ps-5">
+                <h2>Our Restaurant</h2>
+                <p class="fs-5">
+                    At our restaurant, we're all about the food! For us, food is so much more than just nutrition – it's
+                    a way of
+                    communicating, expressing emotions and sharing love. Every dish we cook is infused with something
+                    special, and
+                    we can't wait to share this with you! We want to give you an unforgettable experience, filled with
+                    joy and
+                    delight as you savour our delicious creations. Our team works tirelessly to ensure that every dish
+                    is nothing
+                    short of perfect.
+                </p>
+                <a class='btn btn-secondary nav-link {{#if state.about}}active{{/if}}  w-25' href='about'>About us</a>
+            </div>
+            <div class="col col-6 d-flex justify-content-center">
+                <img class="w-75" src="/images/general/restaurant-chef.jpeg" alt="Restaurant Chef">
+            </div>
+        </div>
+    </div>
+
+    <!-- Most popular dishes  -->
+    <div class="container mt-4" id="popular-products-container">
+        <h1 class="text-center">Most popular dishes</h1>
+        <div class="row g-4 mt-1" id="popular-products-row">
+        </div>
+    </div>
+    <script src="/js/home.js"></script>
+</main>

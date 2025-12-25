@@ -1,0 +1,16 @@
+<main class="flex-fill">
+    <!-- Cart items -->
+    <div class="container mt-4" id="cart-products-container">
+        <h1 class="text-center">Cart</h1>
+        <div class="row g-4 mt-1" id="cart-products-row">
+
+        </div>
+        <div class="row my-4" id="cart-to-checkout" hidden>
+            <div id="cart-total-cost" class="col fs-2"></div>
+            <div class="col fs-2 btn btn-secondary">
+                <a class='nav-link {{#if state.checkout}}active{{/if}}' href='checkout'>Checkout</a>
+            </div>
+        </div>
+    </div>
+    <script src="/js/cart.js"></script>
+</main>

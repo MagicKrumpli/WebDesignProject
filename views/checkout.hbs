@@ -1,0 +1,129 @@
+<main class="flex-fill">
+    <!-- Checkout -->
+    <div class="container mt-4" id="checkout-container">
+        <h1 class="text-center">Checkout</h1>
+        <div class="row mt-1" id="checkout-row">
+            <div class="order-md-1 ">
+                <!-- Checkout Form -->
+                <form class="needs-validation row" id="checkout-form" novalidate="">
+                    <div class="col-6">
+                        <!-- Delivery info -->
+                        <h4 class="mb-3">Delivery address</h4>
+                        <div class="mb-3">
+                            <label for="fullname">Full name</label>
+                            <span class="text-danger">*</span>
+                            <input type="text" class="form-control" id="fullname" required="">
+                            <div class="invalid-feedback">
+                                Full name 1 is required.
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="`">Address line 1</label>
+                            <span class="text-danger">*</span>
+                            <input type="text" class="form-control" id="address-line-1" required="">
+                            <div class="invalid-feedback">
+                                Address line 1 is required.
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="address-line-2">Address line 2</label>
+                            <input type="text" class="form-control" id="address-line-2">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="town-city">Town/City</label>
+                            <span class="text-danger">*</span>
+                            <select class="custom-select d-block w-100" id="town-city" required="">
+                                <option selected disabled value="">Choose...</option>
+                                <option value="Ballymote">Ballymote</option>
+                                <option value="Ballysadare">Ballysadare</option>
+                                <option value="Collooney">Collooney</option>
+                                <option value="Coolaney">Coolaney</option>
+                                <option value="Sligo">Sligo (town)</option>
+                            </select>
+                            <div class="invalid-feedback">
+                                Please provide a valid Town/City.
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="eircode">Eircode</label>
+                            <span class="text-danger">*</span>
+                            <input type="text" class="form-control" id="eircode" placeholder="F91 WFW9" required=""
+                                pattern="[a-zA-Z][0-9]{2}\s[a-zA-Z,0-9]{4}">
+                            <div class="invalid-feedback">
+                                Please provide a valid Eircode.
+                            </div>
+                        </div>
+
+                        <hr class="my-5">
+                    </div>
+
+                    <div class="col-6">
+                        <!-- Payment info -->
+                        <h4 class="mb-3">Payment</h4>
+
+                        <div class="d-block my-3">
+                            <div class="custom-control custom-radio">
+                                <input id="credit" name="paymentMethod" type="radio" class="custom-control-input"
+                                    checked="" required="">
+                                <label class="custom-control-label" for="credit">Credit card</label> 
+                            </div>
+                            <div class="custom-control custom-radio">
+                                <input id="debit" name="paymentMethod" type="radio" class="custom-control-input"
+                                    required="">
+                                <label class="custom-control-label" for="debit">Debit card</label>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="cc-name">Cardholder`s Name</label>
+                                <span class="text-danger">*</span>
+                                <input type="text" class="form-control" id="cc-name" placeholder="Full name"
+                                    required="">
+                                <small class="text-muted">Full name as displayed on card</small>
+                                <div class="invalid-feedback">
+                                    Cardholder`s Name on card is required
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="cc-number">Credit card number</label>
+                                <span class="text-danger">*</span>
+                                <input type="text" class="form-control" id="cc-number" placeholder="1234123412341234"
+                                    required="" pattern="[0-9]{16}">
+                                <div class="invalid-feedback">
+                                    Credit card number is required
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-4 mb-3">
+                                <label for="cc-expiration">Expiration</label>
+                                <span class="text-danger">*</span>
+                                <input type="text" class="form-control" id="cc-expiration" placeholder="MM/YY"
+                                    required="" pattern="(0[1-9]|1[0-2])\/?([0-9]{2})">
+                                <div class="invalid-feedback">
+                                    Expiration date required
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <label for="cc-expiration">CVV</label>
+                                <span class="text-danger">*</span>
+                                <input type="text" class="form-control" id="cc-cvv" placeholder="123" required=""
+                                    pattern="^\d{3}">
+                                <div class="invalid-feedback">
+                                    Security code required
+                                </div>
+                            </div>
+                        </div>
+                        <hr class="mb-4">
+                        <button class="btn btn-success btn-lg btn-block" type="submit" id="checkout-submit-btn">Place
+                            Order</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="/js/checkout.js"></script>
+</main>
